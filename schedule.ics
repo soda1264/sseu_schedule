@@ -4,34 +4,26 @@ PRODID:-//SGEU Schedule Sync//ru
 X-WR-CALNAME:Расписание СГЭУ
 X-WR-TIMEZONE:Europe/Samara
 BEGIN:VEVENT
-SUMMARY:Учебная практика (Консультация)
-DTSTART:20261130T082000Z
-DTEND:20261130T095500Z
-DTSTAMP:20261206T173939Z
-UID:sgeu-1088980@sseu.ru
-DESCRIPTION:Пара №3\nТип: Консультация\nПрепод
- аватель: Шатрова Е.С.\nАудитория: Ауд. 401н
-LOCATION:Ауд. 401н
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Учебная практика (Зачет с оценкой.)
-DTSTART:20261205T100500Z
-DTEND:20261205T114000Z
-DTSTAMP:20261206T173939Z
-UID:sgeu-1088981@sseu.ru
-DESCRIPTION:Пара №4\nТип: Зачет с оценкой.\nПреп
- одаватель: Репова Т.В.\nАудитория: Ауд. 404н
-LOCATION:Ауд. 404н
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Производственная практика (по профи
  лю специальности) (Консультация)
 DTSTART:20261207T082000Z
 DTEND:20261207T095500Z
-DTSTAMP:20261206T173939Z
+DTSTAMP:20261206T235455Z
 UID:sgeu-1088982@sseu.ru
 DESCRIPTION:Пара №3\nТип: Консультация\nПрепод
  аватель: Шатрова Е.С.\nАудитория: Ауд. 301н
 LOCATION:Ауд. 301н
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Производственная практика (по профи
+ лю специальности) (Зачет с оценкой.)
+DTSTART:20261219T100500Z
+DTEND:20261219T114000Z
+DTSTAMP:20261206T235455Z
+UID:sgeu-1088983@sseu.ru
+DESCRIPTION:Пара №4\nТип: Зачет с оценкой.\nПреп
+ одаватель: Колотилина М.А.\nАудитория: Ау
+ дитория не указана
+LOCATION:Аудитория не указана
 END:VEVENT
 END:VCALENDAR
